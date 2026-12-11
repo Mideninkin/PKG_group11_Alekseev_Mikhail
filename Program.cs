@@ -1,7 +1,7 @@
 using System;
 using System.Windows.Forms;
 
-namespace Lab5_Clipping
+namespace Lab6_3D
 {
     internal static class Program
     {
